@@ -7,7 +7,7 @@ function Logo() {
             <div className=''>
                 <Image src='/icon.png' alt='Sigma_Logo' width={110} height={50} />
             </div>
-            <div className={`${GeistSans.className} text-[100px] font-medium leading-none`}> Sigma </div>
+            <div className={`${GeistSans.className} text-[100px] font-medium leading-none text-clip`}> Roni Sikder </div>
         </div>
     )
 }

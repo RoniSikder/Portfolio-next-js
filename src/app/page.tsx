@@ -1,4 +1,5 @@
 import Navbar from "@/components/compact_components/Navbar"
+import Footer from "@/components/compact_components/Footer"
 import { GeistSans } from 'geist/font/sans';
 
 export default function Home() {
@@ -11,6 +12,9 @@ export default function Home() {
         <h1>
           Hello There
         </h1>
+      </div>
+      <div>
+        <Footer/>
       </div>
     </>
 
